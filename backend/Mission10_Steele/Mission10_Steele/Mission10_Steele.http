@@ -1,0 +1,6 @@
+@Mission10_Steele_HostAddress = http://localhost:5062
+
+GET {{Mission10_Steele_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
